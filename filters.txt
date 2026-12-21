@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: Luna GX Social DEV
-! Version: 2.9.0-dev.1
+! Version: 2.9.0-dev.2
 ! Expires: 1 hour
 ! Brave Android - Facebook Desktop
 
@@ -176,13 +176,14 @@ facebook.com##[role="main"] a[href*="/marketplace/item/"] div.x1iorvi4:not(.x78z
 facebook.com##[role="main"] .x8gbvx8 a[href*="/marketplace/item/"] > div > div:last-child:style(padding:5px 4px 9px !important; height:auto !important; min-height:0 !important; box-sizing:border-box !important;)
 
 ! 19 Galeria de anuncios
-facebook.com##[role="dialog"][aria-label="Marketplace Listing Viewer"]:style(width:100vw !important; max-width:100vw !important; min-width:0 !important; height:100dvh !important; max-height:100dvh !important; margin:0 !important; padding:0 !important; box-sizing:border-box !important; overflow:hidden !important; z-index:1010 !important;)
-facebook.com##[aria-label="Marketplace Listing Viewer"] div:has(> .xal61yo + .x12u81az):style(display:flex !important; flex-direction:column !important; align-items:stretch !important; justify-content:flex-start !important; width:100vw !important; max-width:100vw !important; min-width:0 !important; height:100dvh !important; max-height:100dvh !important; margin:0 !important; padding:0 !important; box-sizing:border-box !important; min-height:0 !important; overflow-y:auto !important; overflow-x:hidden !important; overscroll-behavior-x:none !important; overscroll-behavior-y:contain !important; gap:0 !important;)
-facebook.com##[aria-label="Marketplace Listing Viewer"] .xal61yo:has(+ .x12u81az):style(width:100vw !important; max-width:100vw !important; min-width:0 !important; height:54dvh !important; min-height:54dvh !important; max-height:54dvh !important; flex:0 0 54dvh !important; position:relative !important; margin:0 !important; padding:0 !important; background:#000 !important; overflow:clip !important; overscroll-behavior-x:none !important; box-sizing:border-box !important;)
-facebook.com##[aria-label="Marketplace Listing Viewer"] .xal61yo:has(+ .x12u81az) > div:first-child:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important; height:100% !important; min-height:0 !important; max-height:100% !important;)
+facebook.com##[role="dialog"][aria-label="Marketplace Listing Viewer"]:style(width:100vw !important; max-width:100vw !important; min-width:0 !important; height:100dvh !important; max-height:100dvh !important; margin:0 !important; padding:0 !important; box-sizing:border-box !important; overflow:clip !important; overscroll-behavior-x:none !important; z-index:1010 !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] div:has(> .xal61yo + .x12u81az):style(display:flex !important; flex-direction:column !important; align-items:stretch !important; justify-content:flex-start !important; width:100vw !important; max-width:100vw !important; min-width:0 !important; height:100dvh !important; max-height:100dvh !important; margin:0 !important; padding:0 !important; box-sizing:border-box !important; min-height:0 !important; overflow-anchor:none !important; overflow-y:auto !important; overflow-x:hidden !important; overscroll-behavior-x:none !important; overscroll-behavior-y:contain !important; gap:0 !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] .xal61yo:has(+ .x12u81az):style(width:100vw !important; max-width:100vw !important; min-width:0 !important; height:54dvh !important; min-height:54dvh !important; max-height:54dvh !important; flex:0 0 54dvh !important; position:relative !important; margin:0 !important; padding:0 !important; background:#000 !important; contain:paint !important; touch-action:pan-y pinch-zoom !important; overflow:clip !important; overscroll-behavior-x:none !important; box-sizing:border-box !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] .xal61yo:has(+ .x12u81az) > div:first-child:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important; height:100% !important; min-height:0 !important; max-height:100% !important; overflow:clip !important;)
 facebook.com##[aria-label="Marketplace Listing Viewer"] img[alt^="Product photo"]:style(object-fit:contain !important; object-position:center !important; max-width:100vw !important; max-height:49dvh !important;)
-facebook.com##[aria-label="Marketplace Listing Viewer"] [aria-label="View previous image"]:style(zoom:1.75 !important; border-radius:50% !important; touch-action:pan-y pinch-zoom !important; user-select:none !important; -webkit-tap-highlight-color:transparent !important;)
-facebook.com##[aria-label="Marketplace Listing Viewer"] [aria-label="View next image"]:style(zoom:1.75 !important; border-radius:50% !important; touch-action:pan-y pinch-zoom !important; user-select:none !important; -webkit-tap-highlight-color:transparent !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] [aria-label="View previous image"]:style(zoom:1.75 !important; border-radius:50% !important; touch-action:none !important; transition:none !important; user-select:none !important; -webkit-tap-highlight-color:transparent !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] [aria-label="View next image"]:style(zoom:1.75 !important; border-radius:50% !important; touch-action:none !important; transition:none !important; user-select:none !important; -webkit-tap-highlight-color:transparent !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] :is([aria-label="View previous image"],[aria-label="View next image"]) *:style(touch-action:none !important;)
 facebook.com##[aria-label="Marketplace Listing Viewer"] [aria-label^="View photo "]:style(zoom:1.9 !important; border-radius:6px !important; overflow:hidden !important; margin-inline:2px !important;)
 facebook.com##[aria-label="Marketplace Listing Viewer"] [role="button"][aria-label="Close"]:style(zoom:1.6 !important; z-index:1020 !important;)
 
@@ -250,4 +251,4 @@ facebook.com##[role="navigation"][aria-label="Reels"] + div [role="main"] + [rol
 facebook.com##[role="navigation"][aria-label="Reels"] + div [role="main"] + [role="complementary"] > div > div:first-child div[dir="auto"]:style(font-size:17px !important; line-height:1.35 !important; overflow-wrap:anywhere !important;)
 facebook.com##[role="navigation"][aria-label="Reels"] + div [role="main"]:has(+ [role="complementary"]) > div:has(> [aria-label="Resize"]):style(top:var(--lgx-arrow-top) !important; right:15px !important; zoom:1.6 !important;)
 
-! Fim - Luna GX Social 2.9.0-dev.1
+! Fim - Luna GX Social 2.9.0-dev.2
