@@ -1,6 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Luna GX Social
 ! Version: 2.8.4
+! Expires: 1 hour
 ! Brave Android - Facebook Desktop
 
 ! 01 Estrutura
