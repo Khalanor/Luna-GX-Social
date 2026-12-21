@@ -1,0 +1,208 @@
+[Adblock Plus 2.0]
+! Title: Luna GX Social
+! Version: 2.8.2
+! Brave Android - Facebook Desktop
+
+! 01 Estrutura
+facebook.com##html:style(--header-height:110px !important;)
+facebook.com##body:style(--header-height:110px !important;)
+facebook.com##[role="navigation"] ~ [role="main"] + [role="complementary"]
+facebook.com##[role="main"]:style(width:100% !important; max-width:100% !important; margin:0 auto !important; padding-bottom:150px !important; box-sizing:border-box !important;)
+
+! 02 Feed
+facebook.com##[role="main"] .xvue9z:not(.xvue9z .xvue9z):style(zoom:2.5 !important; width:40vw !important; max-width:40vw !important; min-width:0 !important; flex-shrink:0 !important; box-sizing:border-box !important; margin-inline:auto !important;)
+facebook.com##[role="main"] .xvue9z div[dir="auto"]:style(font-size:15px !important; line-height:1.35 !important; overflow-wrap:anywhere !important;)
+facebook.com##[role="main"] .xvue9z [data-ad-preview="message"]:style(font-size:15px !important; line-height:1.35 !important; overflow-wrap:anywhere !important;)
+facebook.com##[role="main"] .xvue9z [data-ad-preview="message"] div[dir="auto"]:style(font-size:15px !important; line-height:1.35 !important;)
+facebook.com##[role="main"] .xvue9z [data-ad-rendering-role="profile_name"]:style(font-size:16px !important; line-height:1.25 !important;)
+facebook.com##[role="main"] .xvue9z [data-ad-rendering-role="profile_name"] span:style(font-size:16px !important; line-height:1.25 !important;)
+facebook.com##[role="main"] .xvue9z [data-ad-preview="message"] a:style(overflow-wrap:anywhere !important; word-break:normal !important;)
+facebook.com##[role="main"] .xvue9z [data-ad-preview="message"] span:style(overflow-wrap:anywhere !important;)
+facebook.com##[role="main"] .xvue9z [role="feed"] > div:style(margin-bottom:6px !important; box-sizing:border-box !important;)
+facebook.com##[role="main"] .xvue9z [role="article"] [role="textbox"]:style(font-size:15px !important; line-height:1.35 !important;)
+
+! 03 Fotos e videos
+facebook.com##[role="main"] .xvue9z a[href*="/photo/"] > div > div[style*="min-width"]:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important;)
+facebook.com##[role="main"] .xvue9z a[href*="photo.php"] > div > div[style*="min-width"]:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important;)
+facebook.com##[role="main"] .xvue9z a[href*="/photos/"] > div > div[style*="min-width"]:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important;)
+facebook.com##[role="dialog"][aria-labelledby] a[href*="/photo/"] > div > div[style*="min-width"]:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important;)
+facebook.com##[role="main"] .xvue9z a:is([href*="/photo/"],[href*="photo.php"],[href*="/photos/"]):style(max-width:100% !important; min-width:0 !important; box-sizing:border-box !important;)
+facebook.com##[role="main"] .xvue9z a:is([href*="/photo/"],[href*="photo.php"],[href*="/photos/"]) img:style(object-fit:contain !important; object-position:center !important; width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important; height:100% !important;)
+facebook.com##[role="main"] .xvue9z img[data-visualcompletion="media-vc-image"]:style(object-fit:contain !important; object-position:center !important; max-width:100% !important;)
+facebook.com##[role="main"] .xvue9z video:style(object-fit:contain !important; object-position:center !important; max-width:100% !important;)
+
+! 04 Stories
+facebook.com##[aria-label="stories tray"]:style(margin-top:4px !important; margin-bottom:4px !important;)
+facebook.com##[aria-label="stories tray"] [role="gridcell"]:style(width:110px !important; min-width:110px !important; height:208px !important; flex-shrink:0 !important; margin-right:6px !important; box-sizing:border-box !important;)
+facebook.com##[aria-label="stories tray"] [role="gridcell"] > div:style(width:110px !important; height:208px !important; border-radius:11px !important;)
+facebook.com##[aria-label="stories tray"] [role="gridcell"] a[href*="/stories/"]:style(height:208px !important; width:110px !important; overflow:hidden !important; border-radius:11px !important; box-sizing:border-box !important;)
+facebook.com##[aria-label="stories tray"] [role="gridcell"] a[href*="/stories/"] > div:first-child:style(--x-paddingTop:189.0909% !important; padding-top:189.0909% !important; height:208px !important; box-sizing:border-box !important; border-radius:11px !important;)
+facebook.com##[aria-label="stories tray"] [role="gridcell"] a[href*="/stories/"] div[dir="auto"]:style(font-size:13px !important; line-height:1.2 !important; font-weight:600 !important; overflow-wrap:normal !important;)
+facebook.com##[aria-label="stories tray"] [role="gridcell"]:last-child:style(margin-right:0 !important;)
+
+! 05 Cabecalho
+facebook.com##[role="banner"]:style(--header-height:110px !important;)
+facebook.com##[role="banner"] > div:has(> a[aria-label="Facebook"]):style(height:110px !important; width:76px !important; left:12px !important; display:flex !important; align-items:center !important; justify-content:center !important;)
+facebook.com##[role="banner"] a[aria-label="Facebook"]:style(width:72px !important; height:72px !important; display:flex !important; align-items:center !important; justify-content:center !important;)
+facebook.com##[role="banner"] a[aria-label="Facebook"] svg:style(width:72px !important; height:72px !important;)
+facebook.com##[role="banner"] > div:has([role="navigation"][aria-label="Facebook"]):style(height:110px !important; background:#252728 !important;)
+facebook.com##[role="banner"] > div:has([role="navigation"][aria-label="Facebook"]) > div:style(height:110px !important; background:#252728 !important;)
+
+! 06 Lupa
+facebook.com##[role="banner"] > div:has(input[aria-label="Search Facebook"]):style(height:110px !important; left:48px !important; display:flex !important; align-items:center !important;)
+facebook.com##[role="banner"] label:has(input[aria-label="Search Facebook"]):not(:focus-within):style(width:68px !important; height:68px !important; min-width:68px !important; position:relative !important; display:flex !important; align-items:center !important; justify-content:center !important; border-radius:50% !important; padding:0 !important; box-sizing:border-box !important; overflow:hidden !important;)
+facebook.com##[role="banner"] label:has(input[aria-label="Search Facebook"]):not(:focus-within) > span:has(svg):style(position:absolute !important; inset:0 !important; width:100% !important; height:100% !important; display:flex !important; align-items:center !important; justify-content:center !important; padding:0 !important; margin:0 !important; pointer-events:none !important; box-sizing:border-box !important; z-index:2 !important;)
+facebook.com##[role="banner"] label:has(input[aria-label="Search Facebook"]):not(:focus-within) > span svg:style(width:38px !important; height:38px !important; min-width:38px !important; display:block !important; padding:0 !important; margin:0 !important; transform:none !important;)
+facebook.com##[role="banner"] label:not(:focus-within) input[aria-label="Search Facebook"]:style(opacity:0 !important; width:100% !important; height:100% !important; cursor:pointer !important; padding:0 !important; margin:0 !important;)
+facebook.com##[role="banner"] input[aria-label="Search Facebook"]:focus:style(opacity:1 !important;)
+
+! 07 Controles
+facebook.com##[role="banner"] > div:has(> [role="navigation"][aria-label="Account Controls and Settings"]):style(height:110px !important; display:flex !important; align-items:center !important; right:0 !important; padding-right:16px !important;)
+facebook.com##[role="navigation"][aria-label="Account Controls and Settings"]:style(height:110px !important; display:flex !important; align-items:center !important; gap:12px !important;)
+facebook.com##[role="navigation"][aria-label="Account Controls and Settings"] > div:style(zoom:1.85 !important; flex-shrink:0 !important;)
+
+! 08 Navegacao inferior
+facebook.com##[role="banner"] [role="navigation"][aria-label="Facebook"]:style(position:fixed !important; top:auto !important; bottom:0 !important; left:0 !important; right:0 !important; width:100vw !important; max-width:100vw !important; height:120px !important; min-height:120px !important; transform:none !important; margin:0 !important; padding:0 !important; background:#252728 !important; border-top:2px solid #444 !important; z-index:1001 !important; box-sizing:border-box !important;)
+facebook.com##[role="banner"] [role="navigation"][aria-label="Facebook"] > ul:style(display:grid !important; grid-template-columns:repeat(5,minmax(0,1fr)) !important; width:100% !important; max-width:100% !important; height:120px !important; padding:0 !important; margin:0 !important; gap:0 !important; box-sizing:border-box !important;)
+facebook.com##[role="banner"] [role="navigation"][aria-label="Facebook"] > ul > li:style(width:100% !important; min-width:0 !important; max-width:none !important; height:120px !important; margin:0 !important; padding:0 !important; display:flex !important; align-items:center !important; justify-content:center !important;)
+facebook.com##[role="banner"] [role="navigation"][aria-label="Facebook"] li a:style(width:100% !important; height:120px !important; max-width:none !important; display:flex !important; align-items:center !important; justify-content:center !important; margin:0 !important; padding:0 !important;)
+facebook.com##[role="banner"] [role="navigation"][aria-label="Facebook"] li a > span:has(svg):style(width:72px !important; height:72px !important; display:flex !important; align-items:center !important; justify-content:center !important;)
+facebook.com##[role="banner"] [role="navigation"][aria-label="Facebook"] li a svg:style(width:72px !important; height:72px !important; min-width:72px !important; min-height:72px !important;)
+
+! 09 Menu dos posts
+facebook.com##[role="main"] .xvue9z :is([aria-label="Like"],[aria-label="Comment"],[aria-label="Share"]) i:style(transform:scale(1.3) !important; transform-origin:center !important;)
+facebook.com##div.xu96u03:has(> div > div > [role="menu"][aria-label="Actions for this post"]):style(position:fixed !important; left:50% !important; top:50% !important; right:auto !important; bottom:auto !important; transform:translate(-50%,-50%) !important; width:max-content !important; max-width:96vw !important; z-index:9999 !important;)
+facebook.com##[role="menu"][aria-label="Actions for this post"]:style(zoom:2.2 !important; width:344px !important; max-width:39vw !important; max-height:34dvh !important; overflow-y:auto !important; overflow-x:hidden !important; transform:none !important; box-sizing:border-box !important; border-radius:12px !important;)
+facebook.com##[role="menu"][aria-label="Actions for this post"] [role="menuitem"]:style(min-height:48px !important;)
+facebook.com##[role="dialog"][aria-label="Your profile"]:style(zoom:2.1 !important; max-width:42vw !important; max-height:37dvh !important; overflow-y:auto !important; box-sizing:border-box !important;)
+
+! 10 Messenger
+facebook.com##.xpqajaz.xixxii4:has([style*="--chat-composer-button-color"]):style(position:fixed !important; bottom:128px !important; right:3.2vw !important; left:auto !important; z-index:9998 !important; max-width:94vw !important;)
+facebook.com##[style*="--chat-composer-button-color"] [role="none"] > div.xcrg951:style(zoom:2.4 !important; width:39vw !important; min-width:0 !important; max-width:39vw !important; height:calc(40dvh - 110px) !important; max-height:calc(40dvh - 110px) !important; margin-inline-start:0 !important; box-sizing:border-box !important; border-radius:12px !important;)
+facebook.com##[style*="--chat-composer-button-color"] [role="textbox"]:style(font-size:18px !important; line-height:1.3 !important;)
+facebook.com##[style*="--chat-composer-button-color"] :is([aria-label="Close tab"],[aria-label="Close chat"]):style(min-width:34px !important; min-height:34px !important;)
+facebook.com##[aria-label="New message"][role="button"]
+
+! 11 Visualizador de fotos
+facebook.com##[role="dialog"][aria-label="Photo Viewer"] > div > div:has(> [role="main"]):style(display:flex !important; flex-direction:column !important; width:100vw !important; height:100dvh !important; overflow-y:auto !important; overflow-x:hidden !important; gap:0 !important;)
+facebook.com##[role="dialog"][aria-label="Photo Viewer"] [role="main"]:style(width:100vw !important; max-width:100vw !important; min-width:0 !important; height:58dvh !important; min-height:58dvh !important; flex:0 0 58dvh !important; padding:0 !important; margin:0 !important; background:#000 !important;)
+facebook.com##[role="dialog"][aria-label="Photo Viewer"] img[data-visualcompletion="media-vc-image"]:style(object-fit:contain !important; object-position:center !important; max-width:100vw !important; max-height:58dvh !important;)
+facebook.com##[role="dialog"][aria-label="Photo Viewer"] [role="complementary"]:style(zoom:2.2 !important; width:45.45vw !important; max-width:45.45vw !important; min-width:0 !important; height:38dvh !important; min-height:38dvh !important; flex-shrink:0 !important; position:relative !important; top:0 !important; margin:0 !important; padding-top:0 !important; overflow-y:auto !important; box-sizing:border-box !important; --header-height:0px !important;)
+facebook.com##[role="dialog"][aria-label="Photo Viewer"] [role="complementary"] > div:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important;)
+facebook.com##[role="dialog"][aria-label="Photo Viewer"] [role="complementary"] > div > div:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important; flex-basis:auto !important;)
+facebook.com##[role="dialog"][aria-label="Photo Viewer"] [role="complementary"] > div > div > div:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important;)
+facebook.com##[role="dialog"][aria-label="Photo Viewer"] [role="complementary"] div[dir="auto"]:style(font-size:17px !important; line-height:1.35 !important; overflow-wrap:anywhere !important;)
+facebook.com##[role="dialog"][aria-label="Photo Viewer"] [role="complementary"] [data-ad-preview="message"]:style(font-size:17px !important; line-height:1.35 !important;)
+facebook.com##[role="dialog"][aria-label="Photo Viewer"] [role="textbox"]:style(font-size:17px !important; line-height:1.35 !important;)
+facebook.com##[role="dialog"][aria-label="Photo Viewer"] :is([aria-label="Zoom In"],[aria-label="Zoom Out"],[aria-label="Enter fullscreen"]):style(zoom:1.8 !important;)
+facebook.com##[role="dialog"][aria-label="Photo Viewer"] > div > [aria-label="Close"]:style(zoom:1.7 !important;)
+
+! 12 Compartilhamento
+facebook.com##[role="dialog"][aria-labelledby]:has([aria-label="Share now"]):style(zoom:1.7 !important; width:55vw !important; max-width:55vw !important; max-height:52dvh !important; min-width:0 !important; overflow-y:auto !important; overflow-x:hidden !important; box-sizing:border-box !important; border-radius:16px !important;)
+facebook.com##[role="dialog"][aria-labelledby]:has([aria-label="Share now"]) > div:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important;)
+facebook.com##[role="dialog"][aria-labelledby]:has([aria-label="Share now"]) div[dir="auto"]:style(font-size:19px !important; line-height:1.3 !important;)
+facebook.com##[role="dialog"][aria-labelledby]:has([aria-label="Share now"]) [role="textbox"]:style(font-size:20px !important; min-height:65px !important;)
+facebook.com##[role="dialog"][aria-labelledby]:has([aria-label="Share now"]) [aria-label="Share now"]:style(min-height:48px !important; font-size:19px !important;)
+
+! 13 Comentarios
+facebook.com##[role="dialog"][aria-labelledby]:has([aria-label^="Actions for this post"]):not(:has([aria-label="Share now"])):style(zoom:2.2 !important; width:44vw !important; max-width:44vw !important; min-width:0 !important; height:38dvh !important; max-height:38dvh !important; box-sizing:border-box !important; border-radius:12px !important; margin-block:auto !important; overflow-y:auto !important; overflow-x:hidden !important;)
+facebook.com##[role="dialog"][aria-labelledby]:has([aria-label^="Actions for this post"]) > div:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important; height:100% !important; max-height:100% !important;)
+facebook.com##[role="dialog"][aria-labelledby]:has([aria-label^="Actions for this post"]) > div > div:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important; max-height:100% !important;)
+facebook.com##[role="dialog"][aria-labelledby]:has([aria-label^="Actions for this post"]) > div > div > div:first-child:style(max-height:38dvh !important; min-height:0 !important; box-sizing:border-box !important;)
+facebook.com##[role="dialog"][aria-labelledby]:has([aria-label^="Actions for this post"]) div[dir="auto"]:style(font-size:17px !important; line-height:1.35 !important; overflow-wrap:anywhere !important;)
+facebook.com##[role="dialog"][aria-labelledby]:has([aria-label^="Actions for this post"]) [role="textbox"]:style(font-size:17px !important; line-height:1.35 !important;)
+facebook.com##[role="dialog"][aria-labelledby]:has([aria-label^="Actions for this post"]) a[href*="/photo/"] img:style(object-fit:contain !important; object-position:center !important; width:100% !important; max-width:100% !important; min-width:0 !important;)
+
+! 14 Sobreposicoes
+facebook.com##[role="banner"]:has(> div:first-child [role="button"][aria-label="Close"][aria-hidden="false"][tabindex="0"]) a[aria-label="Facebook"]:style(display:none !important;)
+facebook.com##[role="banner"]:has(> div:first-child [role="button"][aria-label="Close"][aria-hidden="false"][tabindex="0"]) > div:has(input[aria-label="Search Facebook"]):style(display:none !important;)
+facebook.com##[role="banner"]:has(> div:first-child [role="button"][aria-label="Close"][aria-hidden="false"][tabindex="0"]) [role="navigation"][aria-label="Account Controls and Settings"]:style(display:none !important;)
+facebook.com##[role="banner"]:has(> div:first-child [role="button"][aria-label="Close"][aria-hidden="false"][tabindex="0"]) [role="navigation"][aria-label="Facebook"]:style(display:none !important;)
+facebook.com##body:has([role="dialog"][aria-label="Photo Viewer"]) [role="banner"]:style(display:none !important;)
+facebook.com##[role="banner"] [aria-label="Close"]:style(zoom:1.5 !important;)
+facebook.com##[role="dialog"][aria-label="Photo Viewer"]:style(z-index:1005 !important;)
+facebook.com##[role="dialog"][aria-labelledby]:has([aria-label^="Actions for this post"]):style(z-index:1005 !important;)
+facebook.com##body:has([role="dialog"][aria-labelledby] [aria-label^="Actions for this post"]):has([role="dialog"][aria-labelledby] [aria-label="Close"]) [role="banner"] [aria-label="Close"]:style(display:none !important;)
+
+! 15 Marketplace
+facebook.com##div:has(> [role="navigation"] input[aria-label="Search Marketplace"]):has(> [role="main"]):style(display:flex !important; flex-direction:column !important; align-items:stretch !important; width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important;)
+facebook.com##[role="navigation"]:has(input[aria-label="Search Marketplace"]):style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important; height:auto !important; min-height:0 !important; flex:0 0 auto !important; position:relative !important; margin:0 !important; padding:0 !important;)
+facebook.com##[role="navigation"]:has(input[aria-label="Search Marketplace"]) > div:first-child:style(position:relative !important; top:auto !important; left:auto !important; right:auto !important; bottom:auto !important; width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important; height:auto !important; min-height:0 !important; max-height:none !important; zoom:1.8 !important; flex:none !important; background:#252728 !important; overflow:visible !important;)
+facebook.com##[role="navigation"]:has(input[aria-label="Search Marketplace"]) > div > .xb57i2i:style(height:auto !important; min-height:0 !important; max-height:none !important; overflow:visible !important; flex:none !important; width:100% !important;)
+facebook.com##[role="navigation"]:has(input[aria-label="Search Marketplace"]) > div > .xb57i2i > div:first-child:style(height:auto !important; min-height:0 !important; max-height:none !important; flex:none !important; width:100% !important;)
+facebook.com##[role="navigation"]:has(input[aria-label="Search Marketplace"]) > div > .xkj2jnh:style(display:none !important;)
+
+! 16 Pesquisa
+facebook.com##[role="navigation"]:has(input[aria-label="Search Marketplace"]) h1:style(font-size:27px !important; line-height:1.2 !important; font-weight:700 !important;)
+facebook.com##[role="navigation"]:has(input[aria-label="Search Marketplace"]) > div > div:first-child:style(height:auto !important; min-height:40px !important; margin-top:8px !important; margin-bottom:8px !important;)
+facebook.com##[role="navigation"] label:has(input[aria-label="Search Marketplace"]):style(width:100% !important; min-width:0 !important; height:46px !important; border-radius:24px !important; display:flex !important; align-items:center !important; box-sizing:border-box !important;)
+facebook.com##input[aria-label="Search Marketplace"]:style(font-size:18px !important; line-height:1.3 !important; height:46px !important; min-width:0 !important; flex:1 !important; box-sizing:border-box !important;)
+
+! 17 Categorias
+facebook.com##[role="navigation"] div:has(> ul[aria-label="categories"]):style(display:flex !important; flex-direction:row !important; flex-wrap:nowrap !important; align-items:center !important; width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important; height:auto !important; overflow-x:auto !important; overflow-y:hidden !important; gap:6px !important; padding:6px 10px !important; margin:0 !important; scrollbar-width:none !important; overscroll-behavior-x:contain !important;)
+facebook.com##[role="navigation"] div:has(> ul[aria-label="categories"]) > div:style(flex:0 0 auto !important; width:max-content !important; min-width:0 !important; max-width:none !important; margin:0 !important; padding:0 !important; box-sizing:border-box !important;)
+facebook.com##[role="navigation"] div:has(> ul[aria-label="categories"]) > div > a:style(display:flex !important; align-items:center !important; width:max-content !important; min-height:44px !important; margin:0 !important; padding:0 10px !important; border-radius:22px !important; box-sizing:border-box !important; background-color:#38393b !important;)
+facebook.com##[role="navigation"] ul[aria-label="categories"]:style(display:flex !important; flex-direction:row !important; flex-wrap:nowrap !important; align-items:center !important; flex:0 0 auto !important; width:max-content !important; height:auto !important; gap:6px !important; padding:0 !important; margin:0 !important; list-style:none !important;)
+facebook.com##[role="navigation"] ul[aria-label="categories"] > li:style(flex:0 0 auto !important; width:max-content !important; min-width:0 !important; margin:0 !important; padding:0 !important;)
+facebook.com##[role="navigation"] ul[aria-label="categories"] a:style(display:flex !important; align-items:center !important; width:max-content !important; min-height:44px !important; margin:0 !important; padding:0 10px !important; border-radius:22px !important; box-sizing:border-box !important; background:#38393b !important;)
+facebook.com##[role="navigation"] ul[aria-label="categories"] a span[dir="auto"]:style(font-size:16px !important; white-space:nowrap !important; line-height:1.25 !important;)
+facebook.com##[role="navigation"] div:has(> ul[aria-label="categories"]) > div > a span[dir="auto"]:style(font-size:16px !important; white-space:nowrap !important; line-height:1.25 !important;)
+facebook.com##[role="navigation"] div:has(> ul[aria-label="categories"]) a[aria-current="page"]:style(background:#233e58 !important; color:#65adff !important;)
+
+! 18 Grade de produtos
+facebook.com##[role="navigation"]:has(input[aria-label="Search Marketplace"]) ~ [role="main"]:style(zoom:1.8 !important; width:55.55vw !important; min-width:0 !important; max-width:55.55vw !important; margin:0 auto !important; padding:0 2px 85px !important; flex:0 0 auto !important; box-sizing:border-box !important; align-self:center !important;)
+facebook.com##[role="navigation"]:has(input[aria-label="Search Marketplace"]) ~ [role="main"] > div:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important; margin-inline:auto !important; padding-inline:0 !important;)
+facebook.com##[role="navigation"]:has(input[aria-label="Search Marketplace"]) ~ [role="main"] > div > div:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important; padding-inline:0 !important; margin-inline:auto !important;)
+facebook.com##[role="navigation"]:has(input[aria-label="Search Marketplace"]) ~ [role="main"] h2:style(font-size:22px !important; line-height:1.25 !important; font-weight:700 !important;)
+facebook.com##[role="navigation"]:has(input[aria-label="Search Marketplace"]) ~ [role="main"] h2 span:style(font-size:22px !important; line-height:1.25 !important; font-weight:700 !important;)
+facebook.com##[role="navigation"]:has(input[aria-label="Search Marketplace"]) ~ [role="main"] [role="button"][aria-label*="Location"] span:style(font-size:16px !important; line-height:1.3 !important;)
+facebook.com##[role="navigation"]:has(input[aria-label="Search Marketplace"]) ~ [role="main"] .x11t971q:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important; margin-inline:0 !important; padding-inline:0 !important;)
+facebook.com##[role="navigation"]:has(input[aria-label="Search Marketplace"]) ~ [role="main"] .x1c1uobl:has(.x8gbvx8):style(padding-inline:4px !important; margin-inline:0 !important; box-sizing:border-box !important;)
+facebook.com##[role="main"] .x8gbvx8:has(a[href*="/marketplace/item/"]):style(display:flex !important; flex-direction:row !important; flex-wrap:wrap !important; align-items:flex-start !important; justify-content:flex-start !important; width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important; margin:0 !important; padding:0 !important; gap:0 !important;)
+facebook.com##[role="main"] .x8gbvx8:has(a[href*="/marketplace/item/"]) > div:has(> .xjp7ctv):style(flex:0 0 50% !important; width:50% !important; min-width:0 !important; max-width:50% !important; margin:0 !important; padding:2px !important; box-sizing:border-box !important; flex-basis:50% !important; height:auto !important;)
+facebook.com##[role="main"] .x8gbvx8 > div.x1r8uery:has(a[href*="/marketplace/item/"]):style(flex:0 0 50% !important; width:50% !important; min-width:0 !important; max-width:50% !important; margin:0 !important; padding:2px !important; box-sizing:border-box !important; height:auto !important;)
+facebook.com##[role="navigation"]:has(input[aria-label="Search Marketplace"]) ~ [role="main"] .x8gbvx8 > div.x1r8uery:style(flex:0 0 50% !important; width:50% !important; min-width:0 !important; max-width:50% !important; margin:0 !important; padding:2px !important; box-sizing:border-box !important;)
+facebook.com##[role="main"] .x8gbvx8 > div.x1r8uery > .xjp7ctv > div:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important;)
+facebook.com##[role="main"] .x8gbvx8 a[href*="/marketplace/item/"]:style(display:block !important; width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important;)
+facebook.com##[role="main"] .x8gbvx8 a[href*="/marketplace/item/"] > div:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important;)
+facebook.com##[role="main"] .x8gbvx8 a[href*="/marketplace/item/"] > div > div:first-child:has(img):style(width:100% !important; aspect-ratio:1 / 1 !important; overflow:hidden !important; border-radius:7px !important; box-sizing:border-box !important;)
+facebook.com##[role="main"] .x8gbvx8 a[href*="/marketplace/item/"] img[alt]:style(object-fit:cover !important; object-position:center !important; max-width:100% !important; border-radius:7px !important;)
+facebook.com##[role="main"] a[href*="/marketplace/item/"] span[dir="auto"]:style(font-size:16px !important; line-height:1.3 !important; overflow-wrap:anywhere !important;)
+facebook.com##[role="main"] a[href*="/marketplace/item/"] div.x78zum5 > span[dir="auto"]:style(font-size:20px !important; font-weight:700 !important; line-height:1.25 !important;)
+facebook.com##[role="main"] a[href*="/marketplace/item/"] div.xyqdw3p > span[dir="auto"]:style(font-size:17px !important; font-weight:500 !important; line-height:1.3 !important;)
+facebook.com##[role="main"] a[href*="/marketplace/item/"] div.xyqdw3p > span[dir="auto"] > span:style(font-size:17px !important; line-height:1.3 !important; display:-webkit-box !important; -webkit-line-clamp:2 !important; -webkit-box-orient:vertical !important; overflow:hidden !important;)
+facebook.com##[role="main"] a[href*="/marketplace/item/"] div.x1iorvi4:not(.x78zum5) > span[dir="auto"]:style(font-size:14px !important; line-height:1.3 !important; color:#b0b3b8 !important;)
+facebook.com##[role="main"] .x8gbvx8 a[href*="/marketplace/item/"] > div > div:last-child:style(padding:5px 4px 9px !important; height:auto !important; min-height:0 !important; box-sizing:border-box !important;)
+
+! 19 Galeria de anuncios
+facebook.com##[role="dialog"][aria-label="Marketplace Listing Viewer"]:style(width:100vw !important; max-width:100vw !important; min-width:0 !important; height:100dvh !important; max-height:100dvh !important; margin:0 !important; padding:0 !important; box-sizing:border-box !important; overflow:hidden !important; z-index:1010 !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] div:has(> .xal61yo + .x12u81az):style(display:flex !important; flex-direction:column !important; align-items:stretch !important; justify-content:flex-start !important; width:100vw !important; max-width:100vw !important; min-width:0 !important; height:100dvh !important; max-height:100dvh !important; margin:0 !important; padding:0 !important; box-sizing:border-box !important; min-height:0 !important; overflow-y:auto !important; overflow-x:hidden !important; overscroll-behavior-y:contain !important; gap:0 !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] .xal61yo:has(+ .x12u81az):style(width:100vw !important; max-width:100vw !important; min-width:0 !important; height:54dvh !important; min-height:54dvh !important; max-height:54dvh !important; flex:0 0 54dvh !important; position:relative !important; margin:0 !important; padding:0 !important; background:#000 !important; overflow:hidden !important; box-sizing:border-box !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] .xal61yo:has(+ .x12u81az) > div:first-child:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important; height:100% !important; min-height:0 !important; max-height:100% !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] img[alt^="Product photo"]:style(object-fit:contain !important; object-position:center !important; max-width:100vw !important; max-height:49dvh !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] [aria-label="View previous image"]:style(zoom:1.75 !important; border-radius:50% !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] [aria-label="View next image"]:style(zoom:1.75 !important; border-radius:50% !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] [aria-label^="View photo "]:style(zoom:1.9 !important; border-radius:6px !important; overflow:hidden !important; margin-inline:2px !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] [role="button"][aria-label="Close"]:style(zoom:1.6 !important; z-index:1020 !important;)
+
+! 20 Informacoes do produto
+facebook.com##[aria-label="Marketplace Listing Viewer"] .x12u81az:style(zoom:2.2 !important; width:45.45vw !important; min-width:0 !important; max-width:45.45vw !important; height:auto !important; min-height:21dvh !important; max-height:none !important; flex:0 0 auto !important; position:relative !important; top:auto !important; right:auto !important; left:auto !important; margin:0 !important; padding:0 !important; overflow:visible !important; background:#242526 !important; box-sizing:border-box !important; --header-height:0px !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] .x12u81az > div:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important; height:auto !important; min-height:0 !important; max-height:none !important; flex:none !important; overflow:visible !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] .x12u81az > div > div:first-child:empty:style(display:none !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] .x12u81az > div > .xb57i2i:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important; height:auto !important; min-height:0 !important; max-height:none !important; flex:none !important; overflow:visible !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] .x12u81az > div > .xb57i2i > div:first-child:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important; height:auto !important; min-height:0 !important; max-height:none !important; flex:none !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] .x12u81az > div > .xb57i2i > div:first-child > div:style(width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] .x12u81az h1:style(font-size:23px !important; line-height:1.25 !important; font-weight:700 !important; margin-top:8px !important; overflow-wrap:anywhere !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] .x12u81az h1 span:style(font-size:23px !important; line-height:1.25 !important; font-weight:700 !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] .x12u81az h2:style(font-size:19px !important; line-height:1.3 !important; font-weight:700 !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] .x12u81az h2 span:style(font-size:19px !important; line-height:1.3 !important; font-weight:700 !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] .x12u81az div[dir="auto"]:style(font-size:17px !important; line-height:1.4 !important; overflow-wrap:anywhere !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] .x12u81az span[dir="auto"]:not(h1 span):not(h2 span):style(font-size:16px !important; line-height:1.35 !important; overflow-wrap:anywhere !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] .x12u81az [role="button"]:style(min-height:42px !important; box-sizing:border-box !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] .x12u81az [role="button"] span[dir="auto"]:style(font-size:16px !important; line-height:1.25 !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] .x12u81az > div > .x1daaz14:style(position:relative !important; width:100% !important; min-width:0 !important; max-width:100% !important; box-sizing:border-box !important; height:auto !important; flex-shrink:0 !important; margin:0 !important; padding-bottom:12px !important; background:#242526 !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] [role="textbox"]:style(font-size:17px !important; line-height:1.35 !important; min-height:42px !important; box-sizing:border-box !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] textarea:style(font-size:17px !important; line-height:1.35 !important; min-height:44px !important; box-sizing:border-box !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] [role="button"][aria-label="Send"]:style(min-width:64px !important; min-height:44px !important; border-radius:10px !important;)
+
+! Fim - Luna GX Social 2.8.2
