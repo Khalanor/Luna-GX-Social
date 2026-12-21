@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
-! Title: Luna GX Social
-! Version: 2.8.6
+! Title: Luna GX Social 2.8.6.1
+! Version: 2.8.6.1
 ! Expires: 1 hour
 ! Brave Android - Facebook Desktop
 
@@ -214,6 +214,6 @@ facebook.com##[aria-label="Marketplace Listing Viewer"] div:has(> .xal61yo + .x1
 facebook.com##[aria-label="Marketplace Listing Viewer"] .x8cjs6t.xixxii4.x5yr21d:empty
 
 ! 22 Versao ativa na galeria
-facebook.com##[aria-label="Marketplace Listing Viewer"] .xal61yo:has(+ .x12u81az)::after:style(content:"GX 2.8.6" !important; position:absolute !important; top:16px !important; right:20px !important; z-index:1021 !important; pointer-events:none !important; user-select:none !important; background:rgba(0,0,0,.70) !important; color:white !important; font:600 26px/1.3 sans-serif !important; padding:4px 12px !important; border-radius:20px !important;)
+facebook.com##[aria-label="Marketplace Listing Viewer"] .xal61yo:has(+ .x12u81az)::after:style(content:"GX 2.8.6.1" !important; position:absolute !important; top:16px !important; right:20px !important; z-index:1021 !important; pointer-events:none !important; user-select:none !important; background:rgba(0,0,0,.70) !important; color:white !important; font:600 26px/1.3 sans-serif !important; padding:4px 12px !important; border-radius:20px !important;)
 
-! Fim - Luna GX Social 2.8.6
+! Fim - Luna GX Social 2.8.6.1
